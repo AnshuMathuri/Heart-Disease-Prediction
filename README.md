@@ -1,5 +1,9 @@
 Heart Disease Prediction
 
+## 🚀 Live Demo
+
+[Try the Live Application](http://localhost:8501/)
+
 An end-to-end Machine Learning project that predicts the likelihood of heart disease from patient clinical and physiological features.
 
 🚀 Project Overview
