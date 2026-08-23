@@ -1,0 +1,21 @@
+FEATURE SELECTION REPORT
+============================================================
+
+Selected Features:
+- Age
+- Cholesterol
+- FastingBS
+- Oldpeak
+- Sex
+- ChestPainType
+- RestingECG
+- ExerciseAngina
+- ST_Slope
+- Age Group
+- BP_Category
+- Cholesterol_Category
+
+Removed Features:
+- MaxHR_Age_Ratio
+- MaxHR
+- RestingBP

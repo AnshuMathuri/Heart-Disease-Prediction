@@ -1,0 +1,118 @@
+MODEL EVALUATION REPORT
+============================================================
+
+MODEL: Logistic Regression
+------------------------------------------------------------
+Accuracy  : 0.8594
+Precision : 0.8894
+Recall    : 0.8739
+F1 Score  : 0.8816
+ROC-AUC   : 0.924618859401468
+
+Confusion Matrix:
+[[129  25]
+ [ 29 201]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.82      0.84      0.83       154
+           1       0.89      0.87      0.88       230
+
+    accuracy                           0.86       384
+   macro avg       0.85      0.86      0.85       384
+weighted avg       0.86      0.86      0.86       384
+
+
+MODEL: Decision Tree
+------------------------------------------------------------
+Accuracy  : 0.8099
+Precision : 0.8618
+Recall    : 0.8130
+F1 Score  : 0.8367
+ROC-AUC   : 0.8091191417278374
+
+Confusion Matrix:
+[[124  30]
+ [ 43 187]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.74      0.81      0.77       154
+           1       0.86      0.81      0.84       230
+
+    accuracy                           0.81       384
+   macro avg       0.80      0.81      0.80       384
+weighted avg       0.81      0.81      0.81       384
+
+
+MODEL: Random Forest
+------------------------------------------------------------
+Accuracy  : 0.8880
+Precision : 0.9119
+Recall    : 0.9000
+F1 Score  : 0.9059
+ROC-AUC   : 0.9509881422924901
+
+Confusion Matrix:
+[[134  20]
+ [ 23 207]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.85      0.87      0.86       154
+           1       0.91      0.90      0.91       230
+
+    accuracy                           0.89       384
+   macro avg       0.88      0.89      0.88       384
+weighted avg       0.89      0.89      0.89       384
+
+
+MODEL: KNN
+------------------------------------------------------------
+Accuracy  : 0.8490
+Precision : 0.8805
+Recall    : 0.8652
+F1 Score  : 0.8728
+ROC-AUC   : 0.9052371541501977
+
+Confusion Matrix:
+[[127  27]
+ [ 31 199]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.80      0.82      0.81       154
+           1       0.88      0.87      0.87       230
+
+    accuracy                           0.85       384
+   macro avg       0.84      0.84      0.84       384
+weighted avg       0.85      0.85      0.85       384
+
+
+MODEL: SVM
+------------------------------------------------------------
+Accuracy  : 0.8776
+Precision : 0.9031
+Recall    : 0.8913
+F1 Score  : 0.8972
+ROC-AUC   : 0.935643704121965
+
+Confusion Matrix:
+[[132  22]
+ [ 25 205]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.84      0.86      0.85       154
+           1       0.90      0.89      0.90       230
+
+    accuracy                           0.88       384
+   macro avg       0.87      0.87      0.87       384
+weighted avg       0.88      0.88      0.88       384
+
+

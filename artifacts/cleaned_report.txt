@@ -1,0 +1,34 @@
+DATA CLEANING REPORT
+============================================================
+
+Missing values handled using:
+Numerical → Median
+Categorical → Most Frequent
+
+Final Train Missing Values:
+Age               0
+Sex               0
+ChestPainType     0
+RestingBP         0
+Cholesterol       0
+FastingBS         0
+RestingECG        0
+MaxHR             0
+ExerciseAngina    0
+Oldpeak           0
+ST_Slope          0
+dtype: int64
+
+Final Test Missing Values:
+Age               0
+Sex               0
+ChestPainType     0
+RestingBP         0
+Cholesterol       0
+FastingBS         0
+RestingECG        0
+MaxHR             0
+ExerciseAngina    0
+Oldpeak           0
+ST_Slope          0
+dtype: int64

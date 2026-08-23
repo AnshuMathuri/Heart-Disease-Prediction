@@ -1,0 +1,29 @@
+FEATURE ENGINEERING REPORT
+============================================================
+
+Data Type: train
+
+Final Shape: (1534, 15)
+
+Created Features:
+1. Age Group
+2. BP_Category
+3. Cholesterol_Category
+4. MaxHR_Age_Ratio
+
+Final Columns:
+Age
+Sex
+ChestPainType
+RestingBP
+Cholesterol
+FastingBS
+RestingECG
+MaxHR
+ExerciseAngina
+Oldpeak
+ST_Slope
+Age Group
+BP_Category
+Cholesterol_Category
+MaxHR_Age_Ratio
