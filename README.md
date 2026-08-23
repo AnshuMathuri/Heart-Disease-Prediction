@@ -2,7 +2,7 @@ Heart Disease Prediction
 
 ## 🚀 Live Demo
 
-[Try the Live Application](http://localhost:8501/)
+[Try the Live Application](https://heart-disease-prediction-dcfispuqm7mt3bcgqfeplk.streamlit.app)
 
 An end-to-end Machine Learning project that predicts the likelihood of heart disease from patient clinical and physiological features.
 
